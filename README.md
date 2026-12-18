@@ -8,15 +8,6 @@
 
 I build server-side systems and the mobile apps that talk to them. Most of my work is backend: REST APIs and services in **Java Spring Boot** and **PHP Laravel**. On mobile I write **Kotlin** for Android and **Swift** for iOS, and I reach for **C++** and **JavaScript** when a project needs them.
 
-### Projects
-
-<p>
-  <a href="https://github.com/Jamoliddin2001/CarBookingSystem"><img src="./cards/car-booking.svg" alt="CarBookingSystem: car booking web application, Laravel" width="49%" /></a>
-  <a href="https://github.com/Jamoliddin2001/BiometricAuthentication"><img src="./cards/biometric.svg" alt="BiometricAuthentication: fingerprint and face login for Android, Kotlin" width="49%" /></a>
-  <a href="https://github.com/Jamoliddin2001/MSUTest"><img src="./cards/msutest.svg" alt="MSUTest: testing app for students, Kotlin" width="49%" /></a>
-  <a href="https://github.com/Jamoliddin2001/My_Note"><img src="./cards/my-note.svg" alt="My_Note: note-taking app for Android, Java" width="49%" /></a>
-</p>
-
 ### Open source
 
 <p>
