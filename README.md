@@ -27,8 +27,5 @@ I build server-side systems and the mobile apps that talk to them. Most of my wo
 ### Activity
 
 <p>
-  <img src="https://streak-stats.demolab.com?user=Jamoliddin2001&background=0F1532&border=262E5C&stroke=262E5C&ring=FFB547&fire=FFB547&currStreakNum=E8ECFF&sideNums=E8ECFF&currStreakLabel=FFB547&sideLabels=A9B1D6&dates=6F7AA8&border_radius=16" alt="Contribution streak" width="100%" />
-</p>
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jamoliddin2001&bg_color=0F1532&color=A9B1D6&title_color=E8ECFF&line=A97BFF&point=FFB547&area=true&area_color=A97BFF&hide_border=true&radius=16&custom_title=Contributions%20over%20the%20last%2030%20days" alt="Contributions over the last 30 days" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Jamoliddin2001&background=0F1532&border=262E5C&stroke=262E5C&ring=FFB547&fire=FFB547&currStreakNum=E8ECFF&sideNums=E8ECFF&currStreakLabel=FFB547&sideLabels=A9B1D6&dates=6F7AA8&border_radius=16" alt="Contribution streak: total contributions, current and longest streak" />
 </p>
