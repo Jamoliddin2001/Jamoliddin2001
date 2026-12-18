@@ -1,171 +1,196 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380">
-<defs>
-<radialGradient id="bg" cx="50%" cy="57%" r="75%"><stop offset="0" stop-color="#1b1340"/><stop offset="0.55" stop-color="#0b0b24"/><stop offset="1" stop-color="#04040e"/></radialGradient>
-<radialGradient id="sun" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff7c2"/><stop offset="0.45" stop-color="#ffcc33"/><stop offset="1" stop-color="#ff7a00"/></radialGradient>
-<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffb300" stop-opacity="0.55"/><stop offset="1" stop-color="#ff7a00" stop-opacity="0"/></radialGradient>
-<linearGradient id="title" x1="0" x2="1"><stop offset="0" stop-color="#7ee8fa"/><stop offset="0.5" stop-color="#c3a6ff"/><stop offset="1" stop-color="#ff9ad5"/></linearGradient>
-<clipPath id="r"><rect width="1000" height="380" rx="18"/></clipPath>
-</defs>
-<g clip-path="url(#r)">
-<rect width="1000" height="380" fill="url(#bg)"/>
-<circle cx="323.8" cy="57.3" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="2.3s" begin="2.7s" repeatCount="indefinite"/></circle>
-<circle cx="58.0" cy="192.8" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.3s" begin="2.1s" repeatCount="indefinite"/></circle>
-<circle cx="551.0" cy="22.5" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="2.5s" begin="1.1s" repeatCount="indefinite"/></circle>
-<circle cx="947.7" cy="219.3" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.2s" begin="1.1s" repeatCount="indefinite"/></circle>
-<circle cx="133.2" cy="159.3" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="2.5s" begin="1.5s" repeatCount="indefinite"/></circle>
-<circle cx="180.7" cy="221.0" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="3.5s" begin="2.7s" repeatCount="indefinite"/></circle>
-<circle cx="59.6" cy="78.3" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="3.7s" begin="1.6s" repeatCount="indefinite"/></circle>
-<circle cx="453.2" cy="113.9" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="4.8s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="525.2" cy="332.6" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="3.2s" begin="4.9s" repeatCount="indefinite"/></circle>
-<circle cx="418.1" cy="287.7" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="5.7s" begin="2.1s" repeatCount="indefinite"/></circle>
-<circle cx="77.6" cy="212.1" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="3.4s" begin="1.8s" repeatCount="indefinite"/></circle>
-<circle cx="796.9" cy="26.1" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="5.8s" begin="2.4s" repeatCount="indefinite"/></circle>
-<circle cx="60.7" cy="266.6" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="6.0s" begin="4.1s" repeatCount="indefinite"/></circle>
-<circle cx="385.8" cy="254.1" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="5.8s" begin="1.8s" repeatCount="indefinite"/></circle>
-<circle cx="493.7" cy="82.9" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="2.5s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="871.4" cy="30.6" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="3.6s" begin="1.4s" repeatCount="indefinite"/></circle>
-<circle cx="430.5" cy="209.1" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="5.9s" begin="3.4s" repeatCount="indefinite"/></circle>
-<circle cx="230.8" cy="31.5" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="2.9s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="589.1" cy="99.8" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="2.6s" begin="2.7s" repeatCount="indefinite"/></circle>
-<circle cx="318.6" cy="47.7" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="5.8s" begin="3.3s" repeatCount="indefinite"/></circle>
-<circle cx="456.6" cy="331.0" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="3.6s" begin="2.0s" repeatCount="indefinite"/></circle>
-<circle cx="634.3" cy="23.7" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="5.9s" begin="2.2s" repeatCount="indefinite"/></circle>
-<circle cx="600.7" cy="38.9" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="2.6s" begin="0.5s" repeatCount="indefinite"/></circle>
-<circle cx="25.5" cy="332.2" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="3.5s" begin="3.2s" repeatCount="indefinite"/></circle>
-<circle cx="602.3" cy="180.2" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="5.4s" begin="5.0s" repeatCount="indefinite"/></circle>
-<circle cx="483.8" cy="32.6" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="5.0s" begin="3.7s" repeatCount="indefinite"/></circle>
-<circle cx="692.1" cy="196.2" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="5.8s" begin="2.6s" repeatCount="indefinite"/></circle>
-<circle cx="543.2" cy="10.3" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="3.2s" begin="3.2s" repeatCount="indefinite"/></circle>
-<circle cx="845.4" cy="197.0" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="3.4s" begin="1.1s" repeatCount="indefinite"/></circle>
-<circle cx="502.7" cy="241.8" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.2s" begin="4.9s" repeatCount="indefinite"/></circle>
-<circle cx="806.1" cy="311.0" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="2.8s" begin="2.5s" repeatCount="indefinite"/></circle>
-<circle cx="989.6" cy="300.2" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="3.0s" begin="3.5s" repeatCount="indefinite"/></circle>
-<circle cx="447.2" cy="356.1" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="5.8s" begin="1.8s" repeatCount="indefinite"/></circle>
-<circle cx="226.8" cy="74.7" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.30;1" dur="3.9s" begin="4.9s" repeatCount="indefinite"/></circle>
-<circle cx="1.9" cy="345.5" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="5.2s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="909.8" cy="297.3" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="3.9s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="332.5" cy="304.3" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="3.9s" begin="3.7s" repeatCount="indefinite"/></circle>
-<circle cx="158.9" cy="377.4" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="4.5s" repeatCount="indefinite"/></circle>
-<circle cx="146.2" cy="314.1" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="4.6s" begin="1.8s" repeatCount="indefinite"/></circle>
-<circle cx="131.0" cy="5.4" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="4.1s" begin="4.7s" repeatCount="indefinite"/></circle>
-<circle cx="871.7" cy="313.9" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="2.1s" begin="1.1s" repeatCount="indefinite"/></circle>
-<circle cx="763.7" cy="123.9" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.7s" begin="0.7s" repeatCount="indefinite"/></circle>
-<circle cx="353.8" cy="174.1" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.3s" begin="2.6s" repeatCount="indefinite"/></circle>
-<circle cx="878.2" cy="49.7" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="4.1s" begin="0.1s" repeatCount="indefinite"/></circle>
-<circle cx="183.1" cy="1.5" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="2.7s" begin="2.4s" repeatCount="indefinite"/></circle>
-<circle cx="556.5" cy="123.9" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="4.1s" begin="2.4s" repeatCount="indefinite"/></circle>
-<circle cx="883.2" cy="21.6" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="3.1s" begin="3.9s" repeatCount="indefinite"/></circle>
-<circle cx="561.7" cy="288.8" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="3.8s" begin="3.1s" repeatCount="indefinite"/></circle>
-<circle cx="512.2" cy="263.2" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="4.0s" begin="4.0s" repeatCount="indefinite"/></circle>
-<circle cx="247.7" cy="198.8" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.20;1" dur="5.7s" begin="4.5s" repeatCount="indefinite"/></circle>
-<circle cx="447.5" cy="158.3" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="3.8s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="73.1" cy="254.4" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="5.6s" begin="0.8s" repeatCount="indefinite"/></circle>
-<circle cx="660.3" cy="54.3" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="5.9s" begin="1.1s" repeatCount="indefinite"/></circle>
-<circle cx="398.3" cy="185.2" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="2.6s" begin="2.2s" repeatCount="indefinite"/></circle>
-<circle cx="339.1" cy="74.4" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="2.4s" begin="1.8s" repeatCount="indefinite"/></circle>
-<circle cx="458.7" cy="267.2" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="3.3s" begin="3.1s" repeatCount="indefinite"/></circle>
-<circle cx="64.3" cy="374.3" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="5.9s" begin="0.5s" repeatCount="indefinite"/></circle>
-<circle cx="39.6" cy="296.0" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.0s" begin="4.1s" repeatCount="indefinite"/></circle>
-<circle cx="676.0" cy="359.5" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="2.6s" begin="4.6s" repeatCount="indefinite"/></circle>
-<circle cx="700.4" cy="34.0" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="5.2s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="268.9" cy="6.4" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.2s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="66.6" cy="327.9" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="2.0s" begin="5.0s" repeatCount="indefinite"/></circle>
-<circle cx="915.4" cy="236.2" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="4.1s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="161.4" cy="19.1" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="5.7s" begin="3.1s" repeatCount="indefinite"/></circle>
-<circle cx="205.9" cy="169.4" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.40;1" dur="3.1s" begin="4.0s" repeatCount="indefinite"/></circle>
-<circle cx="36.9" cy="7.0" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="4.2s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="934.6" cy="40.4" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="4.6s" begin="2.7s" repeatCount="indefinite"/></circle>
-<circle cx="970.3" cy="117.0" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.9s" begin="1.7s" repeatCount="indefinite"/></circle>
-<circle cx="706.7" cy="241.7" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="6.0s" begin="4.9s" repeatCount="indefinite"/></circle>
-<circle cx="14.3" cy="237.7" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="3.7s" begin="0.3s" repeatCount="indefinite"/></circle>
-<circle cx="380.9" cy="192.3" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.16;1" dur="4.4s" begin="3.5s" repeatCount="indefinite"/></circle>
-<circle cx="185.4" cy="102.2" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="3.1s" begin="4.8s" repeatCount="indefinite"/></circle>
-<circle cx="547.1" cy="92.9" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="2.9s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="83.9" cy="106.0" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="3.0s" begin="3.9s" repeatCount="indefinite"/></circle>
-<circle cx="817.0" cy="54.7" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="2.2s" begin="0.1s" repeatCount="indefinite"/></circle>
-<circle cx="232.8" cy="222.5" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="5.4s" begin="0.8s" repeatCount="indefinite"/></circle>
-<circle cx="784.0" cy="226.7" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="4.9s" begin="2.5s" repeatCount="indefinite"/></circle>
-<circle cx="618.7" cy="55.0" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="4.5s" begin="3.7s" repeatCount="indefinite"/></circle>
-<circle cx="139.3" cy="199.0" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.15;1" dur="4.3s" begin="4.1s" repeatCount="indefinite"/></circle>
-<circle cx="686.5" cy="303.2" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="2.3s" begin="0.2s" repeatCount="indefinite"/></circle>
-<circle cx="959.5" cy="143.1" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="4.2s" begin="3.1s" repeatCount="indefinite"/></circle>
-<circle cx="680.7" cy="185.9" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.8s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="897.9" cy="34.9" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.3s" begin="3.7s" repeatCount="indefinite"/></circle>
-<circle cx="74.4" cy="100.9" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="2.9s" begin="3.2s" repeatCount="indefinite"/></circle>
-<circle cx="845.5" cy="29.2" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="5.1s" begin="3.1s" repeatCount="indefinite"/></circle>
-<circle cx="77.5" cy="56.0" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="4.6s" begin="3.5s" repeatCount="indefinite"/></circle>
-<circle cx="133.4" cy="183.3" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.32;1" dur="3.1s" begin="3.4s" repeatCount="indefinite"/></circle>
-<circle cx="675.7" cy="110.5" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.34;1" dur="3.1s" begin="2.3s" repeatCount="indefinite"/></circle>
-<circle cx="993.3" cy="208.6" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.15;1" dur="5.9s" begin="4.7s" repeatCount="indefinite"/></circle>
-<circle cx="459.0" cy="311.6" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="6.0s" begin="1.9s" repeatCount="indefinite"/></circle>
-<circle cx="930.5" cy="28.4" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="2.6s" begin="2.6s" repeatCount="indefinite"/></circle>
-<circle cx="132.6" cy="311.7" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="3.1s" begin="0.6s" repeatCount="indefinite"/></circle>
-<circle cx="497.9" cy="332.9" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="2.1s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle cx="450.8" cy="114.7" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="3.7s" begin="1.9s" repeatCount="indefinite"/></circle>
-<circle cx="331.3" cy="123.3" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="5.4s" begin="0.6s" repeatCount="indefinite"/></circle>
-<circle cx="713.0" cy="342.6" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="3.0s" begin="0.3s" repeatCount="indefinite"/></circle>
-<circle cx="870.0" cy="29.0" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.22;1" dur="5.0s" begin="4.3s" repeatCount="indefinite"/></circle>
-<circle cx="51.6" cy="251.6" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.28;1" dur="3.0s" begin="1.3s" repeatCount="indefinite"/></circle>
-<circle cx="189.8" cy="141.9" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="5.5s" begin="4.1s" repeatCount="indefinite"/></circle>
-<circle cx="913.4" cy="357.5" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="2.8s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle cx="410.9" cy="233.7" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.16;1" dur="4.6s" begin="1.4s" repeatCount="indefinite"/></circle>
-<circle cx="926.8" cy="48.4" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="3.7s" begin="1.4s" repeatCount="indefinite"/></circle>
-<circle cx="738.7" cy="248.1" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="4.6s" begin="1.5s" repeatCount="indefinite"/></circle>
-<circle cx="394.4" cy="63.6" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" begin="2.5s" repeatCount="indefinite"/></circle>
-<circle cx="550.4" cy="172.1" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="6.0s" begin="2.2s" repeatCount="indefinite"/></circle>
-<circle cx="192.4" cy="34.5" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.24;1" dur="4.2s" begin="1.6s" repeatCount="indefinite"/></circle>
-<circle cx="809.4" cy="76.8" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.25;1" dur="5.0s" begin="2.1s" repeatCount="indefinite"/></circle>
-<circle cx="524.2" cy="143.2" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.29;1" dur="5.0s" begin="2.5s" repeatCount="indefinite"/></circle>
-<circle cx="360.1" cy="261.0" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.20;1" dur="4.5s" begin="4.3s" repeatCount="indefinite"/></circle>
-<circle cx="271.0" cy="94.4" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="4.6s" begin="2.2s" repeatCount="indefinite"/></circle>
-<circle cx="814.3" cy="367.9" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="2.1s" begin="3.5s" repeatCount="indefinite"/></circle>
-<circle cx="473.3" cy="223.1" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="2.3s" begin="4.7s" repeatCount="indefinite"/></circle>
-<circle cx="527.9" cy="177.9" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="3.0s" begin="0.5s" repeatCount="indefinite"/></circle>
-<circle cx="522.4" cy="259.2" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.15;1" dur="2.3s" begin="3.9s" repeatCount="indefinite"/></circle>
-<circle cx="125.7" cy="216.4" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="4.6s" begin="1.5s" repeatCount="indefinite"/></circle>
-<circle cx="251.8" cy="241.8" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
-<circle cx="191.7" cy="99.1" r="1.6" fill="#fff"><animate attributeName="opacity" values="1;0.40;1" dur="2.0s" begin="2.7s" repeatCount="indefinite"/></circle>
-<circle cx="278.6" cy="120.2" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="3.9s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="960.6" cy="267.8" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.37;1" dur="2.2s" begin="1.0s" repeatCount="indefinite"/></circle>
-<circle cx="647.2" cy="30.8" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="4.7s" begin="4.6s" repeatCount="indefinite"/></circle>
-<circle cx="34.1" cy="128.5" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.15;1" dur="3.4s" begin="2.0s" repeatCount="indefinite"/></circle>
-<circle cx="292.1" cy="321.2" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="2.8s" begin="4.8s" repeatCount="indefinite"/></circle>
-<circle cx="820.0" cy="87.7" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="3.1s" begin="4.4s" repeatCount="indefinite"/></circle>
-<circle cx="623.6" cy="231.8" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.16;1" dur="3.9s" begin="4.6s" repeatCount="indefinite"/></circle>
-<circle cx="594.8" cy="350.3" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.19;1" dur="2.9s" begin="4.9s" repeatCount="indefinite"/></circle>
-<circle cx="51.8" cy="22.9" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.23;1" dur="3.8s" begin="3.6s" repeatCount="indefinite"/></circle>
-<circle cx="113.2" cy="30.2" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.38;1" dur="3.3s" begin="0.9s" repeatCount="indefinite"/></circle>
-<circle cx="746.3" cy="12.1" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.26;1" dur="5.4s" begin="4.9s" repeatCount="indefinite"/></circle>
-<circle cx="109.0" cy="29.7" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.18;1" dur="3.4s" begin="4.8s" repeatCount="indefinite"/></circle>
-<circle cx="964.3" cy="78.8" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="5.1s" begin="1.5s" repeatCount="indefinite"/></circle>
-<circle cx="87.8" cy="268.0" r="0.8" fill="#fff"><animate attributeName="opacity" values="1;0.20;1" dur="3.5s" begin="4.6s" repeatCount="indefinite"/></circle>
-<circle cx="364.2" cy="340.9" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.31;1" dur="4.5s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="404.8" cy="142.7" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.21;1" dur="2.3s" begin="4.6s" repeatCount="indefinite"/></circle>
-<circle cx="747.3" cy="341.4" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.39;1" dur="3.5s" begin="1.7s" repeatCount="indefinite"/></circle>
-<circle cx="43.6" cy="283.6" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.33;1" dur="5.7s" begin="1.5s" repeatCount="indefinite"/></circle>
-<circle cx="595.6" cy="306.2" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.27;1" dur="2.1s" begin="1.2s" repeatCount="indefinite"/></circle>
-<circle cx="956.8" cy="362.5" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="5.2s" begin="4.6s" repeatCount="indefinite"/></circle>
-<circle cx="132.7" cy="188.7" r="0.6" fill="#fff"><animate attributeName="opacity" values="1;0.36;1" dur="5.2s" begin="3.7s" repeatCount="indefinite"/></circle>
-<circle cx="772.8" cy="230.8" r="1" fill="#fff"><animate attributeName="opacity" values="1;0.35;1" dur="5.4s" begin="2.3s" repeatCount="indefinite"/></circle>
-<circle cx="595.7" cy="194.5" r="1.2" fill="#fff"><animate attributeName="opacity" values="1;0.17;1" dur="5.0s" begin="1.2s" repeatCount="indefinite"/></circle>
-<line x1="0" y1="0" x2="70" y2="0" stroke="#fff" stroke-width="1.6" stroke-linecap="round" opacity="0">
-<animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.05;0.15;1" dur="9s" repeatCount="indefinite"/>
-<animateTransform attributeName="transform" type="translate" values="820,30;560,140;560,140" keyTimes="0;0.15;1" dur="9s" repeatCount="indefinite"/></line>
-<ellipse cx="500" cy="215" rx="95" ry="24" fill="none" stroke="#8fa3ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="none"/>
-<ellipse cx="500" cy="215" rx="150" ry="38" fill="none" stroke="#8fa3ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 5"/>
-<ellipse cx="500" cy="215" rx="210" ry="53" fill="none" stroke="#8fa3ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="none"/>
-<ellipse cx="500" cy="215" rx="275" ry="69" fill="none" stroke="#8fa3ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 5"/>
-<ellipse cx="500" cy="215" rx="350" ry="88" fill="none" stroke="#8fa3ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="none"/>
-<ellipse cx="500" cy="215" rx="430" ry="108" fill="none" stroke="#8fa3ff" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 5"/>
-<circle cx="500" cy="215" r="70" fill="url(#glow)"><animate attributeName="r" values="62;76;62" dur="4s" repeatCount="indefinite"/></circle>
-<circle cx="500" cy="215" r="30" fill="url(#sun)"/>
-<g><circle r="4" fill="#b8b8c8"/><animateMotion dur="5s" begin="-0.2s" repeatCount="indefinite" path="M 405,215 a 95,24 0 1,0 190,0 a 95,24 0 1,0 -190,0"/></g>
-<g><circle r="6" fill="#ffb86b"/><animateMotion dur="8s" begin="-4.4s" repeatCount="indefinite" path="M 350,215 a 150,38 0 1,0 300,0 a 150,38 0 1,0 -300,0"/></g>
-<g><circle r="7" fill="#4fc3f7"/><circle r="2" cx="13" fill="#ddd"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="3s" repeatCount="indefinite"/></circle><animateMotion dur="12s" begin="-3.9s" repeatCount="indefinite" path="M 290,215 a 210,53 0 1,0 420,0 a 210,53 0 1,0 -420,0"/></g>
-<g><circle r="5.5" fill="#ff6e54"/><animateMotion dur="16s" begin="-15.7s" repeatCount="indefinite" path="M 225,215 a 275,69 0 1,0 550,0 a 275,69 0 1,0 -550,0"/></g>
-<g><circle r="12" fill="#e0b07a"/><animateMotion dur="24s" begin="-21.2s" repeatCount="indefinite" path="M 150,215 a 350,88 0 1,0 700,0 a 350,88 0 1,0 -700,0"/></g>
-<g><circle r="10" fill="#f3d9a4"/><ellipse rx="20" ry="5.5" fill="none" stroke="#f3d9a4" stroke-opacity="0.8" stroke-width="1.5"/><animateMotion dur="34s" begin="-33.6s" repeatCount="indefinite" path="M 70,215 a 430,108 0 1,0 860,0 a 430,108 0 1,0 -860,0"/></g>
-<text x="500" y="62" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="700" fill="url(#title)">Jamoliddin Sharipov
-<animate attributeName="opacity" values="0;1" dur="1.5s" fill="freeze"/></text>
-<text x="500" y="92" text-anchor="middle" font-family="'Fira Code','Consolas',monospace" font-size="16" fill="#c9d1ff" opacity="0.9">Software Developer · Backend &amp; Mobile</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Jamoliddin Sharipov, software developer. Planets orbiting a sun represent his stack: JavaScript, C++, Swift, Kotlin, Laravel and Spring Boot.">
+<style>@font-face{font-family:Unb;font-weight:600;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:Plex;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}@font-face{font-family:Plex;font-weight:500;src:url(data:font/woff2;base64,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) format('woff2')}@keyframes orbit{to{offset-distance:100%}}@keyframes tw{50%{opacity:.25}}@keyframes pulse{50%{transform:scale(1.12)}}.p{offset-rotate:0deg;animation:orbit linear infinite}.s{animation:tw ease-in-out infinite}.g{transform-box:fill-box;transform-origin:center;animation:pulse 5s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.p,.s,.g{animation-play-state:paused}}</style>
+<defs><radialGradient id="bg" cx="70%" cy="50%" r="80%"><stop offset="0" stop-color="#18205A"/><stop offset=".5" stop-color="#0E143A"/><stop offset="1" stop-color="#090D26"/></radialGradient>
+<radialGradient id="sun" cx="45%" cy="40%" r="60%"><stop offset="0" stop-color="#FFF1C9"/><stop offset=".5" stop-color="#FFB547"/><stop offset="1" stop-color="#F07A2A"/></radialGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#FFB547" stop-opacity=".45"/><stop offset="1" stop-color="#FFB547" stop-opacity="0"/></radialGradient>
+<clipPath id="c"><rect width="1200" height="440" rx="20"/></clipPath></defs><g clip-path="url(#c)">
+<rect width="1200" height="440" fill="url(#bg)"/>
+<circle class="s" cx="543" cy="246" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.8s;animation-delay:-6.0s"/>
+<circle class="s" cx="228" cy="354" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.5s;animation-delay:-5.6s"/>
+<circle class="s" cx="113" cy="133" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.2s;animation-delay:-6.2s"/>
+<circle class="s" cx="761" cy="262" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.9s;animation-delay:-4.6s"/>
+<circle class="s" cx="739" cy="69" r="0.5" fill="#fff" opacity=".8" style="animation-duration:6.3s;animation-delay:-0.4s"/>
+<circle class="s" cx="43" cy="387" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.1s;animation-delay:-3.2s"/>
+<circle class="s" cx="529" cy="371" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-2.1s"/>
+<circle class="s" cx="6" cy="37" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-3.9s"/>
+<circle class="s" cx="1118" cy="37" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.3s;animation-delay:-1.6s"/>
+<circle class="s" cx="347" cy="31" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-5.9s"/>
+<circle class="s" cx="464" cy="422" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-6.5s"/>
+<circle class="s" cx="63" cy="165" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.7s;animation-delay:-4.0s"/>
+<circle class="s" cx="238" cy="297" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.3s;animation-delay:-2.3s"/>
+<circle class="s" cx="1157" cy="334" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-4.9s"/>
+<circle class="s" cx="13" cy="205" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.7s;animation-delay:-3.9s"/>
+<circle class="s" cx="537" cy="84" r="0.7" fill="#fff" opacity=".8" style="animation-duration:4.7s;animation-delay:-2.7s"/>
+<circle class="s" cx="474" cy="436" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.1s;animation-delay:-6.8s"/>
+<circle class="s" cx="964" cy="134" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.8s;animation-delay:-2.8s"/>
+<circle class="s" cx="1025" cy="282" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-1.0s"/>
+<circle class="s" cx="530" cy="4" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.3s;animation-delay:-2.1s"/>
+<circle class="s" cx="88" cy="40" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.5s;animation-delay:-0.1s"/>
+<circle class="s" cx="442" cy="274" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.8s;animation-delay:-3.4s"/>
+<circle class="s" cx="689" cy="381" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.5s;animation-delay:-2.2s"/>
+<circle class="s" cx="274" cy="269" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.6s;animation-delay:-4.4s"/>
+<circle class="s" cx="665" cy="302" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.5s;animation-delay:-4.2s"/>
+<circle class="s" cx="506" cy="46" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.0s;animation-delay:-1.8s"/>
+<circle class="s" cx="888" cy="172" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.3s;animation-delay:-4.2s"/>
+<circle class="s" cx="352" cy="77" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-3.4s"/>
+<circle class="s" cx="784" cy="271" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.1s;animation-delay:-6.4s"/>
+<circle class="s" cx="245" cy="7" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-1.7s"/>
+<circle class="s" cx="56" cy="124" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.3s;animation-delay:-0.9s"/>
+<circle class="s" cx="435" cy="392" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-4.8s"/>
+<circle class="s" cx="701" cy="62" r="0.5" fill="#fff" opacity=".8" style="animation-duration:6.7s;animation-delay:-3.3s"/>
+<circle class="s" cx="429" cy="137" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.1s;animation-delay:-4.5s"/>
+<circle class="s" cx="579" cy="321" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-0.5s"/>
+<circle class="s" cx="544" cy="162" r="0.5" fill="#fff" opacity=".8" style="animation-duration:6.6s;animation-delay:-5.2s"/>
+<circle class="s" cx="844" cy="349" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.4s;animation-delay:-4.8s"/>
+<circle class="s" cx="1081" cy="383" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.8s;animation-delay:-0.2s"/>
+<circle class="s" cx="600" cy="6" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.5s;animation-delay:-0.1s"/>
+<circle class="s" cx="87" cy="40" r="0.5" fill="#fff" opacity=".8" style="animation-duration:7.0s;animation-delay:-6.2s"/>
+<circle class="s" cx="874" cy="171" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.8s;animation-delay:-3.2s"/>
+<circle class="s" cx="650" cy="228" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.1s;animation-delay:-4.2s"/>
+<circle class="s" cx="577" cy="101" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.0s;animation-delay:-4.3s"/>
+<circle class="s" cx="1105" cy="113" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.5s;animation-delay:-1.0s"/>
+<circle class="s" cx="734" cy="228" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-3.1s"/>
+<circle class="s" cx="1070" cy="144" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.8s;animation-delay:-3.0s"/>
+<circle class="s" cx="967" cy="402" r="0.7" fill="#fff" opacity=".8" style="animation-duration:4.5s;animation-delay:-4.1s"/>
+<circle class="s" cx="380" cy="60" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.4s;animation-delay:-6.3s"/>
+<circle class="s" cx="49" cy="28" r="0.9" fill="#fff" opacity=".8" style="animation-duration:6.3s;animation-delay:-0.8s"/>
+<circle class="s" cx="566" cy="407" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.5s;animation-delay:-3.6s"/>
+<circle class="s" cx="807" cy="315" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.8s;animation-delay:-0.5s"/>
+<circle class="s" cx="38" cy="384" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.7s;animation-delay:-2.0s"/>
+<circle class="s" cx="425" cy="286" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.1s;animation-delay:-1.0s"/>
+<circle class="s" cx="546" cy="11" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-1.0s"/>
+<circle class="s" cx="56" cy="277" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.4s;animation-delay:-3.7s"/>
+<circle class="s" cx="768" cy="162" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.7s;animation-delay:-1.4s"/>
+<circle class="s" cx="570" cy="79" r="0.5" fill="#fff" opacity=".8" style="animation-duration:6.0s;animation-delay:-3.7s"/>
+<circle class="s" cx="43" cy="100" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.2s;animation-delay:-6.6s"/>
+<circle class="s" cx="600" cy="439" r="0.7" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-5.5s"/>
+<circle class="s" cx="1087" cy="38" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-3.2s"/>
+<circle class="s" cx="751" cy="400" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.2s;animation-delay:-4.6s"/>
+<circle class="s" cx="603" cy="361" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.9s;animation-delay:-4.6s"/>
+<circle class="s" cx="246" cy="318" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-6.3s"/>
+<circle class="s" cx="1177" cy="430" r="1.4" fill="#fff" opacity=".8" style="animation-duration:6.9s;animation-delay:-6.5s"/>
+<circle class="s" cx="314" cy="316" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.4s;animation-delay:-0.6s"/>
+<circle class="s" cx="529" cy="242" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.9s;animation-delay:-0.2s"/>
+<circle class="s" cx="971" cy="28" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.7s;animation-delay:-2.3s"/>
+<circle class="s" cx="945" cy="62" r="0.7" fill="#fff" opacity=".8" style="animation-duration:7.0s;animation-delay:-6.3s"/>
+<circle class="s" cx="622" cy="298" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.8s;animation-delay:-3.4s"/>
+<circle class="s" cx="1139" cy="38" r="0.7" fill="#fff" opacity=".8" style="animation-duration:4.8s;animation-delay:-3.9s"/>
+<circle class="s" cx="997" cy="247" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.1s;animation-delay:-5.9s"/>
+<circle class="s" cx="672" cy="137" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.8s;animation-delay:-6.1s"/>
+<circle class="s" cx="731" cy="134" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.9s;animation-delay:-3.7s"/>
+<circle class="s" cx="688" cy="88" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-0.0s"/>
+<circle class="s" cx="452" cy="237" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.1s;animation-delay:-2.8s"/>
+<circle class="s" cx="961" cy="248" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.4s;animation-delay:-1.2s"/>
+<circle class="s" cx="1117" cy="202" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.1s;animation-delay:-3.3s"/>
+<circle class="s" cx="152" cy="191" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.1s;animation-delay:-0.8s"/>
+<circle class="s" cx="503" cy="13" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-5.5s"/>
+<circle class="s" cx="27" cy="85" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.0s;animation-delay:-2.0s"/>
+<circle class="s" cx="868" cy="108" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.4s;animation-delay:-5.1s"/>
+<circle class="s" cx="147" cy="225" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.9s;animation-delay:-4.9s"/>
+<circle class="s" cx="1054" cy="10" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.3s;animation-delay:-4.3s"/>
+<circle class="s" cx="646" cy="380" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-3.7s"/>
+<circle class="s" cx="1022" cy="269" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-5.2s"/>
+<circle class="s" cx="973" cy="397" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.4s;animation-delay:-6.2s"/>
+<circle class="s" cx="234" cy="342" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.6s;animation-delay:-0.9s"/>
+<circle class="s" cx="287" cy="320" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-3.0s"/>
+<circle class="s" cx="1129" cy="239" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.8s;animation-delay:-4.4s"/>
+<circle class="s" cx="959" cy="42" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.7s;animation-delay:-6.4s"/>
+<circle class="s" cx="1162" cy="51" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.5s;animation-delay:-2.4s"/>
+<circle class="s" cx="1198" cy="366" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.9s;animation-delay:-0.2s"/>
+<circle class="s" cx="914" cy="270" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.9s;animation-delay:-1.3s"/>
+<circle class="s" cx="138" cy="76" r="0.7" fill="#fff" opacity=".8" style="animation-duration:7.0s;animation-delay:-6.5s"/>
+<circle class="s" cx="114" cy="27" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.3s;animation-delay:-0.7s"/>
+<circle class="s" cx="469" cy="188" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.7s;animation-delay:-4.2s"/>
+<circle class="s" cx="16" cy="308" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.7s;animation-delay:-3.2s"/>
+<circle class="s" cx="887" cy="178" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.4s;animation-delay:-0.7s"/>
+<circle class="s" cx="951" cy="142" r="0.5" fill="#fff" opacity=".8" style="animation-duration:6.2s;animation-delay:-4.9s"/>
+<circle class="s" cx="1033" cy="277" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.3s;animation-delay:-1.3s"/>
+<circle class="s" cx="702" cy="150" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.1s;animation-delay:-0.8s"/>
+<circle class="s" cx="892" cy="70" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-2.3s"/>
+<circle class="s" cx="647" cy="163" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.1s;animation-delay:-2.8s"/>
+<circle class="s" cx="867" cy="31" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.2s;animation-delay:-0.7s"/>
+<circle class="s" cx="1066" cy="436" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-1.9s"/>
+<circle class="s" cx="1154" cy="132" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-4.0s"/>
+<circle class="s" cx="640" cy="171" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-4.9s"/>
+<circle class="s" cx="914" cy="431" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-0.8s"/>
+<circle class="s" cx="284" cy="195" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-1.4s"/>
+<circle class="s" cx="451" cy="43" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.1s;animation-delay:-2.4s"/>
+<circle class="s" cx="649" cy="183" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.3s;animation-delay:-7.0s"/>
+<circle class="s" cx="766" cy="356" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.2s;animation-delay:-4.7s"/>
+<circle class="s" cx="1146" cy="170" r="0.7" fill="#fff" opacity=".8" style="animation-duration:4.5s;animation-delay:-6.8s"/>
+<circle class="s" cx="1027" cy="238" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-6.6s"/>
+<circle class="s" cx="505" cy="232" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.2s;animation-delay:-3.7s"/>
+<circle class="s" cx="580" cy="119" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.7s;animation-delay:-5.2s"/>
+<circle class="s" cx="32" cy="340" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-1.1s"/>
+<circle class="s" cx="906" cy="172" r="0.9" fill="#fff" opacity=".8" style="animation-duration:6.0s;animation-delay:-0.4s"/>
+<circle class="s" cx="1187" cy="416" r="0.5" fill="#fff" opacity=".8" style="animation-duration:6.2s;animation-delay:-1.6s"/>
+<circle class="s" cx="863" cy="110" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-0.7s"/>
+<circle class="s" cx="972" cy="400" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.9s;animation-delay:-5.7s"/>
+<circle class="s" cx="724" cy="51" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.7s;animation-delay:-0.8s"/>
+<circle class="s" cx="1033" cy="157" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.5s;animation-delay:-3.1s"/>
+<circle class="s" cx="801" cy="200" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-4.8s"/>
+<circle class="s" cx="437" cy="327" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.8s;animation-delay:-5.1s"/>
+<circle class="s" cx="286" cy="50" r="0.9" fill="#fff" opacity=".8" style="animation-duration:6.1s;animation-delay:-4.4s"/>
+<circle class="s" cx="431" cy="119" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.8s;animation-delay:-1.3s"/>
+<circle class="s" cx="334" cy="105" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.0s;animation-delay:-4.6s"/>
+<circle class="s" cx="235" cy="301" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.0s;animation-delay:-1.8s"/>
+<circle class="s" cx="32" cy="17" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.2s;animation-delay:-0.5s"/>
+<circle class="s" cx="104" cy="298" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-6.9s"/>
+<circle class="s" cx="581" cy="156" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.4s;animation-delay:-5.2s"/>
+<circle class="s" cx="1006" cy="33" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.8s;animation-delay:-5.8s"/>
+<circle class="s" cx="1006" cy="338" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.7s;animation-delay:-1.8s"/>
+<circle class="s" cx="972" cy="162" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.3s;animation-delay:-3.8s"/>
+<circle class="s" cx="895" cy="405" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-4.1s"/>
+<circle class="s" cx="554" cy="143" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.3s;animation-delay:-3.9s"/>
+<circle class="s" cx="582" cy="302" r="0.9" fill="#fff" opacity=".8" style="animation-duration:6.3s;animation-delay:-0.1s"/>
+<circle class="s" cx="372" cy="401" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.3s;animation-delay:-2.1s"/>
+<circle class="s" cx="870" cy="305" r="0.9" fill="#fff" opacity=".8" style="animation-duration:6.5s;animation-delay:-1.5s"/>
+<circle class="s" cx="789" cy="144" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.3s;animation-delay:-3.1s"/>
+<circle class="s" cx="714" cy="397" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.8s;animation-delay:-5.6s"/>
+<circle class="s" cx="366" cy="140" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.9s;animation-delay:-5.1s"/>
+<circle class="s" cx="619" cy="37" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.1s;animation-delay:-4.7s"/>
+<circle class="s" cx="702" cy="350" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.5s;animation-delay:-2.7s"/>
+<circle class="s" cx="186" cy="260" r="0.7" fill="#fff" opacity=".8" style="animation-duration:3.7s;animation-delay:-5.3s"/>
+<circle class="s" cx="1057" cy="124" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.9s;animation-delay:-0.4s"/>
+<circle class="s" cx="190" cy="130" r="0.5" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-5.6s"/>
+<circle class="s" cx="77" cy="241" r="1.4" fill="#fff" opacity=".8" style="animation-duration:3.3s;animation-delay:-0.6s"/>
+<circle class="s" cx="884" cy="396" r="0.5" fill="#fff" opacity=".8" style="animation-duration:3.1s;animation-delay:-4.6s"/>
+<circle class="s" cx="117" cy="359" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.0s;animation-delay:-1.5s"/>
+<circle class="s" cx="918" cy="229" r="1.1" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-2.4s"/>
+<circle class="s" cx="1162" cy="296" r="1.1" fill="#fff" opacity=".8" style="animation-duration:5.0s;animation-delay:-5.6s"/>
+<circle class="s" cx="87" cy="272" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-5.8s"/>
+<circle class="s" cx="800" cy="376" r="1.1" fill="#fff" opacity=".8" style="animation-duration:6.3s;animation-delay:-6.2s"/>
+<circle class="s" cx="1149" cy="282" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.4s;animation-delay:-0.1s"/>
+<circle class="s" cx="132" cy="406" r="0.7" fill="#fff" opacity=".8" style="animation-duration:4.0s;animation-delay:-1.1s"/>
+<circle class="s" cx="762" cy="301" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.8s;animation-delay:-3.0s"/>
+<circle class="s" cx="350" cy="427" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.9s;animation-delay:-5.1s"/>
+<circle class="s" cx="364" cy="68" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.6s;animation-delay:-5.3s"/>
+<circle class="s" cx="21" cy="212" r="0.5" fill="#fff" opacity=".8" style="animation-duration:4.3s;animation-delay:-1.4s"/>
+<circle class="s" cx="431" cy="259" r="1.4" fill="#fff" opacity=".8" style="animation-duration:5.9s;animation-delay:-4.2s"/>
+<circle class="s" cx="269" cy="81" r="0.9" fill="#fff" opacity=".8" style="animation-duration:4.6s;animation-delay:-6.4s"/>
+<circle class="s" cx="1125" cy="276" r="1.4" fill="#fff" opacity=".8" style="animation-duration:4.9s;animation-delay:-1.8s"/>
+<circle class="s" cx="1065" cy="402" r="0.9" fill="#fff" opacity=".8" style="animation-duration:5.6s;animation-delay:-5.4s"/>
+<circle class="s" cx="111" cy="380" r="1.1" fill="#fff" opacity=".8" style="animation-duration:3.2s;animation-delay:-6.6s"/>
+<circle class="s" cx="962" cy="169" r="1.4" fill="#fff" opacity=".8" style="animation-duration:6.2s;animation-delay:-5.4s"/>
+<circle class="s" cx="945" cy="25" r="0.7" fill="#fff" opacity=".8" style="animation-duration:6.6s;animation-delay:-6.1s"/>
+<circle class="s" cx="1086" cy="198" r="0.7" fill="#fff" opacity=".8" style="animation-duration:5.9s;animation-delay:-4.2s"/>
+<circle class="s" cx="189" cy="69" r="0.9" fill="#fff" opacity=".8" style="animation-duration:3.6s;animation-delay:-6.4s"/>
+<ellipse cx="850" cy="222" rx="80" ry="24.0" fill="none" stroke="#7F8CFF" stroke-opacity=".2"/>
+<ellipse cx="850" cy="222" rx="125" ry="37.5" fill="none" stroke="#7F8CFF" stroke-opacity=".2"/>
+<ellipse cx="850" cy="222" rx="170" ry="51.0" fill="none" stroke="#7F8CFF" stroke-opacity=".2"/>
+<ellipse cx="850" cy="222" rx="215" ry="64.5" fill="none" stroke="#7F8CFF" stroke-opacity=".2"/>
+<ellipse cx="850" cy="222" rx="265" ry="79.5" fill="none" stroke="#7F8CFF" stroke-opacity=".2"/>
+<ellipse cx="850" cy="222" rx="315" ry="94.5" fill="none" stroke="#7F8CFF" stroke-opacity=".2"/>
+<circle class="g" cx="850" cy="222" r="70" fill="url(#glow)"/><circle cx="850" cy="222" r="26" fill="url(#sun)"/>
+<g class="p" style="offset-path:path('M770,222A80,24.0 0 1 0 930,222A80,24.0 0 1 0 770,222Z');animation-duration:6s;animation-delay:-4.9s"><circle r="4" fill="#F2D65C"/><text x="11" y="-8" font-family="Plex" font-weight="500" font-size="15" fill="#D5DBFA">JS</text></g>
+<g class="p" style="offset-path:path('M725,222A125,37.5 0 1 0 975,222A125,37.5 0 1 0 725,222Z');animation-duration:9s;animation-delay:-1.2s"><circle r="5" fill="#4CC3D9"/><text x="12" y="-9" font-family="Plex" font-weight="500" font-size="15" fill="#D5DBFA">C++</text></g>
+<g class="p" style="offset-path:path('M680,222A170,51.0 0 1 0 1020,222A170,51.0 0 1 0 680,222Z');animation-duration:13s;animation-delay:-9.6s"><circle r="6" fill="#FF7A59"/><text x="13" y="-10" font-family="Plex" font-weight="500" font-size="15" fill="#D5DBFA">Swift</text></g>
+<g class="p" style="offset-path:path('M635,222A215,64.5 0 1 0 1065,222A215,64.5 0 1 0 635,222Z');animation-duration:18s;animation-delay:-11.2s"><circle r="7.5" fill="#A97BFF"/><text x="14.5" y="-11.5" font-family="Plex" font-weight="500" font-size="15" fill="#D5DBFA">Kotlin</text></g>
+<g class="p" style="offset-path:path('M585,222A265,79.5 0 1 0 1115,222A265,79.5 0 1 0 585,222Z');animation-duration:26s;animation-delay:-13.4s"><circle r="11" fill="#FF5C6C"/><circle cx="18" r="2.2" fill="#F3C4CB"/><text x="23" y="-15" font-family="Plex" font-weight="500" font-size="15" fill="#D5DBFA">Laravel</text></g>
+<g class="p" style="offset-path:path('M535,222A315,94.5 0 1 0 1165,222A315,94.5 0 1 0 535,222Z');animation-duration:36s;animation-delay:-1.9s"><ellipse rx="27.3" ry="7.8" fill="none" stroke="#6DD58C" stroke-opacity=".7" stroke-width="1.6"/><circle r="13" fill="#6DD58C"/><text x="20" y="-17" font-family="Plex" font-weight="500" font-size="15" fill="#D5DBFA">Spring Boot</text></g>
+<text x="64" y="176" font-family="Unb" font-weight="600" font-size="60" letter-spacing="-1" fill="#E8ECFF">Jamoliddin</text>
+<text x="64" y="248" font-family="Unb" font-weight="600" font-size="60" letter-spacing="-1" fill="#E8ECFF">Sharipov</text>
+<rect x="66" y="280" width="48" height="4" rx="2" fill="#FFB547"/>
+<text x="64" y="326" font-family="Plex" font-size="21" fill="#A9B1D6">Software developer building backends</text>
+<text x="64" y="356" font-family="Plex" font-size="21" fill="#A9B1D6">and mobile apps. Dushanbe, Tajikistan.</text>
 </g></svg>

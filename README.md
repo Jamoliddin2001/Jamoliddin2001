@@ -1,62 +1,34 @@
-<p align="center">
-  <img src="./space-banner.svg" alt="Jamoliddin Sharipov — Software Developer" width="100%" />
+<a href="https://github.com/Jamoliddin2001"><img src="./space-banner.svg" alt="Jamoliddin Sharipov, software developer. Planets orbiting a sun represent his stack: JavaScript, C++, Swift, Kotlin, Laravel and Spring Boot." width="100%" /></a>
+
+<p>
+  <a href="mailto:sh.jamoliddin2001@gmail.com"><img src="https://img.shields.io/badge/sh.jamoliddin2001%40gmail.com-0F1532?style=flat-square&logo=gmail&logoColor=FFB547" alt="Email: sh.jamoliddin2001@gmail.com" /></a>
+  <a href="https://t.me/jmd_dev"><img src="https://img.shields.io/badge/%40jmd__dev-0F1532?style=flat-square&logo=telegram&logoColor=4CC3D9" alt="Telegram: @jmd_dev" /></a>
+  <a href="https://www.linkedin.com/in/jamoliddin-sharipov-40592a246/"><img src="https://img.shields.io/badge/Jamoliddin%20Sharipov-0F1532?style=flat-square&logo=linkedin&logoColor=A97BFF" alt="LinkedIn: Jamoliddin Sharipov" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Jamoliddin2001">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=C3A6FF&center=true&vCenter=true&width=560&lines=Software+Developer;Backend%3A+Java+Spring+Boot+%7C+PHP+Laravel;Mobile%3A+Kotlin+%7C+Swift;Time+is+life+%E2%8F%B3" alt="Typing SVG" />
-  </a>
+I build server-side systems and the mobile apps that talk to them. Most of my work is backend: REST APIs and services in **Java Spring Boot** and **PHP Laravel**. On mobile I write **Kotlin** for Android and **Swift** for iOS, and I reach for **C++** and **JavaScript** when a project needs them.
+
+### Projects
+
+<p>
+  <a href="https://github.com/Jamoliddin2001/CarBookingSystem"><img src="./cards/car-booking.svg" alt="CarBookingSystem: car booking web application, Laravel" width="49%" /></a>
+  <a href="https://github.com/Jamoliddin2001/BiometricAuthentication"><img src="./cards/biometric.svg" alt="BiometricAuthentication: fingerprint and face login for Android, Kotlin" width="49%" /></a>
+  <a href="https://github.com/Jamoliddin2001/MSUTest"><img src="./cards/msutest.svg" alt="MSUTest: testing app for students, Kotlin" width="49%" /></a>
+  <a href="https://github.com/Jamoliddin2001/My_Note"><img src="./cards/my-note.svg" alt="My_Note: note-taking app for Android, Java" width="49%" /></a>
 </p>
 
-<p align="center">
-  <a href="mailto:sh.jamoliddin2001@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://t.me/jmd_dev"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
-  <a href="https://www.linkedin.com/in/jamoliddin-sharipov-40592a246/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Jamoliddin2001&label=Profile%20views&color=7c4dff&style=for-the-badge" alt="Profile views" />
+### Open source
+
+<p>
+  <a href="https://github.com/Jamoliddin2001/laravel-js-localization"><img src="./cards/js-localization.svg" alt="laravel-js-localization: Laravel translations in JavaScript, fork of andywer/laravel-js-localization" width="49%" /></a>
+  <a href="https://github.com/Jamoliddin2001/pgschema"><img src="./cards/pgschema.svg" alt="pgschema: PostgreSQL schema manager for Laravel 10, fork of racklin/pgschema" width="49%" /></a>
 </p>
 
----
+### Activity
 
-### 🧑‍💻 About me
-
-I'm a **Software Developer** focused on **backend development**, and I also build **mobile applications**.
-
-- ⚙️ **Backend:** REST APIs and web services with **Java Spring Boot** and **PHP Laravel**
-- 📱 **Mobile:** Android apps with **Kotlin**, iOS with **Swift**
-- 🧩 **Open source:** I work with and maintain Laravel packages
-- 📍 Dushanbe, Tajikistan
-
-### 🛠 Tech stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,kotlin,swift,cpp,js&theme=dark" alt="Languages and frameworks" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=androidstudio,postgres,mysql,git,github,linux&theme=dark" alt="Tools" />
+<p>
+  <img src="https://streak-stats.demolab.com?user=Jamoliddin2001&background=0F1532&border=262E5C&stroke=262E5C&ring=FFB547&fire=FFB547&currStreakNum=E8ECFF&sideNums=E8ECFF&currStreakLabel=FFB547&sideLabels=A9B1D6&dates=6F7AA8&border_radius=16" alt="Contribution streak" width="100%" />
 </p>
-
-### 🌐 Open source
-
-| Package | Description |
-|---|---|
-| [laravel-js-localization](https://github.com/Jamoliddin2001/laravel-js-localization) | Use Laravel localization messages in JavaScript. Fork of [andywer/laravel-js-localization](https://github.com/andywer/laravel-js-localization) |
-| [pgschema](https://github.com/Jamoliddin2001/pgschema) | PostgreSQL schema manager for Laravel 10. Fork of [racklin/pgschema](https://github.com/racklin/pgschema) |
-
-### 🚀 Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [CarBookingSystem](https://github.com/Jamoliddin2001/CarBookingSystem) | Car booking web application | PHP, Laravel |
-| [BiometricAuthentication](https://github.com/Jamoliddin2001/BiometricAuthentication) | Fingerprint and face authentication for Android | Kotlin |
-| [MSUTest](https://github.com/Jamoliddin2001/MSUTest) | Testing app for students | Kotlin |
-| [My_Note](https://github.com/Jamoliddin2001/My_Note) | Notes app for Android | Java |
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Jamoliddin2001&show_icons=true&hide_border=true&count_private=true&theme=tokyonight" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jamoliddin2001&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Jamoliddin2001&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jamoliddin2001&bg_color=0F1532&color=A9B1D6&title_color=E8ECFF&line=A97BFF&point=FFB547&area=true&area_color=A97BFF&hide_border=true&radius=16&custom_title=Contributions%20over%20the%20last%2030%20days" alt="Contributions over the last 30 days" width="100%" />
 </p>
